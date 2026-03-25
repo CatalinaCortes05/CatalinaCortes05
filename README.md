@@ -1,3 +1,10 @@
+<!--
+CONFIG
+FULL_NAME: Andrea Catalina Cortes Ramires
+GITHUB_USER: CatalinaCortes05
+EMAIL: accortes-2022b@corhuila.edu.co
+CODE_ORGANIZATION: code-corhuila 
+-->
 ## Hi there 👋
 
 <!--
